@@ -11,6 +11,7 @@
 <a href="https://mermaidstudio.net"><img src="https://img.shields.io/badge/MermaidStudio-1F9E8E?style=for-the-badge&logo=mermaid&logoColor=white" alt="MermaidStudio" /></a>
 <a href="https://play.google.com/store/apps/details?id=com.mermaidstudio.net"><img src="https://img.shields.io/badge/Now_on_Google_Play-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" /></a>
 <a href="https://carte-radon.ca"><img src="https://img.shields.io/badge/Carte%20Radon-2E7D32?style=for-the-badge&logo=leaflet&logoColor=white" alt="Carte Radon" /></a>
+<a href="https://github.com/CatFoxVoyager/MacGameBar"><img src="https://img.shields.io/badge/MacGameBar-22A85B?style=for-the-badge&logo=apple&logoColor=white" alt="MacGameBar" /></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=CatFoxVoyager&style=for-the-badge&color=00d9ff&label=PROFILE+VIEWS" alt="profile views" />
@@ -40,6 +41,7 @@ I work in cybersecurity, and I spend my free time building open-source tools tha
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
 | **[MermaidStudio](https://mermaidstudio.net)** · [`repo`](https://github.com/CatFoxVoyager/MermaidStudio) | Open-source Mermaid diagram editor with an AI assistant. AI runs **fully in your browser** via WebGPU (Qwen3.5) — no server, no data leaving the tab. Version history, templates, diffs, export. **Now on Google Play** (Android, v2.1.0 — 26 shapes, offline-first). | TypeScript · WebGPU (WebLLM/Qwen3.5) · Capacitor Android · Kotlin |
+| **[MacGameBar](https://github.com/CatFoxVoyager/MacGameBar)** · [`v0.3.0`](https://github.com/CatFoxVoyager/MacGameBar/releases/tag/v0.3.0) | Open-source, **100% Xbox-controller-driven** macOS clone of Windows Game Bar for Apple Silicon & TV setups. 3-tier overlay + 10-foot **TV Mode**, full-screen Xbox Cloud & Remote Play (WebKit), multi-drive Steam library, CoreAudio output/volume controls, and Moonlight-style in-game combo — zero keyboard or mouse required. | Swift 6 · SwiftUI · AppKit · IOKit HID · CoreAudio · WebKit |
 | **[Carte citoyenne du radon](https://carte-radon.ca)** | A community radon-risk map for Canada. Type an address, get the risk. Citizens can add their own anonymous test results to enrich the map for their neighbourhood, on top of Health Canada open data. | TypeScript · MapLibre · Protomaps |
 | **[CVE → MITRE ATT&CK](https://huggingface.co/datasets/SpongeBOB9684/CVE-TO-MITRE)** · [`write-up`](https://www.linkedin.com/pulse/automatiser-le-mapping-cve-mitre-attck-avec-bert-dataset-dufault-azace/) | Multi-label ModernBERT-Large classifier that maps raw CVE descriptions to **all 691 ATT&CK techniques & sub-techniques**. Built the dataset from scratch (real + synthetic, LLM-generated then audited) to beat class imbalance. Dataset published on 🤗. | Python · PyTorch · Transformers · Optuna |
 | **LLM-driven pentest tooling** | Workflow orchestration, model evaluation and automated report generation for offensive security engagements. | Python · local + hosted LLMs |
@@ -58,6 +60,7 @@ I work in cybersecurity, and I spend my free time building open-source tools tha
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
@@ -105,6 +108,7 @@ attaquemitre2.csv   ATT&CK reference (id, name, description, platforms)
 ## 🧪 Currently
 
 ```text
+[▓▓▓▓▓▓▓▓░░] shipping MacGameBar v0.3.0 for macOS Apple Silicon
 [▓▓▓▓▓▓▓▓░░] shipping MermaidStudio 2.1.0 on Google Play
 [▓▓▓▓▓▓▓▓▓░] shipping features on carte-radon.ca
 [▓▓▓▓▓▓▓░░░] smaller, faster in-browser models for MermaidStudio
